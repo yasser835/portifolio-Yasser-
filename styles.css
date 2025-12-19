@@ -1,0 +1,317 @@
+/* Reset e variáveis */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #ff6b6b;
+    --secondary-color: #4ecdc4;
+    --bg-dark: #1a1a1a;
+    --bg-light: #2d2d2d;
+    --text-light: #ffffff;
+    --text-muted: #cccccc;
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* Corpo */
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    background-color: var(--bg-light);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navegação {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logotipo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.navegação ul {
+    display: flex;
+    list-style: none;
+}
+
+.navegação ul li {
+    margin-left: 2rem;
+}
+
+.navegação ul li a {
+    text-decoration: none;
+    color: var(--text-light);
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navegação ul li a:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+/* Hero */
+#hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.conteudo-hero {
+    z-index: 2;
+    animation: fadeIn 1s ease-in;
+}
+
+.conteudo-hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.conteudo-hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.fundo-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--bg-light), var(--bg-dark));
+    z-index: 1;
+}
+
+/* Seções */
+section {
+    padding: 5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: fadeInUp 1s ease-out;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.foto-perfil {
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Habilidades */
+.lista-habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.habilidade {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.barra-progresso {
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    height: 10px;
+    overflow: hidden;
+}
+
+.progresso {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+/* Disponibilidade */
+.tabela-disponibilidade {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+}
+
+.tabela-disponibilidade th, .tabela-disponibilidade td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid var(--bg-light);
+}
+
+.tabela-disponibilidade th {
+    background-color: var(--bg-light);
+    color: var(--primary-color);
+}
+
+.disponivel {
+    color: var(--secondary-color);
+}
+
+.ocupado {
+    color: var(--text-muted);
+}
+
+/* Projetos */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.cartao-projeto {
+    background: var(--bg-light);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cartao-projeto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cartao-projeto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contato */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+}
+
+.formulario input, .formulario textarea {
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--bg-light);
+    color: var(--text-light);
+    font-family: var(--font-family);
+}
+
+.botao {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* Redes sociais */
+.redes-sociais {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.link-rede {
+    margin: 0 10px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.link-rede:hover {
+    color: var(--secondary-color);
+}
+
+/* Horários */
+.horarios {
+    margin-top: 2rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--bg-light);
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .navegação {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    
+    .navegação ul {
+        margin-top: 1rem;
+    }
+    
+    .navegação ul li {
+        margin-left: 1rem;
+    }
+    
+    #about {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .conteudo-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .lista-habilidades {
+        grid-template-columns: 1fr;
+    }
+    
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+}
